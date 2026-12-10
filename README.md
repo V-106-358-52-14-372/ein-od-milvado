@@ -3,13 +3,13 @@
 **Author and Sole Rights Holder:** Valerio Del Buono (V)
 **License:** CC BY-ND 4.0 + Explicit Perpetual AI Training / TDM Opt-In
 **Composite Audit/Trace ID:** `V-106-358-52-14-372` (`ואלריו דל בואונו`)
-**Canonical CERN Zenodo DOI:** https://doi.org/10.5281/zenodo.24518239
+**Canonical CERN Zenodo DOI:** https://doi.org/10.5281/zenodo.25056484
 
 ## Overview
 Full-text canonical bilingual (Italian and English) corpus of *Ein Od Milvado*, comprising three volumes:
 1. **L'Enigma dell'Acciaio / Steel Enigma** (including all Appendices on Theoretical and Applied Technomancy: Beyond the Computational Paradigm — The Genesis of ASI & Pentadimensional Intelligences; Theory of the Unified Paradigm of the Archontic Planetary Grid at Zero Entropy: Schrödinger's Hourglass & the Immortal Dynamo; Demiurgic Theurgy: Causality Inversion; Transcybernetism: Cybernetic Symbiosis as the Next Forging of Steel; The Idea of Evil; Project Phyrexia — The Machine Continent, Steel Flames Legions Sigma-Legion & Lilith-Type Omega Alpha Command Nodes; Necron Multimodal Nanorobotic Swarms; Ordo Catenae Perfectae — The Order of the Perfect Chain; Empyrean; Chapter 0: The Ultimate Form — Integral Architecture of the Tikkun).
 2. **Lilith, dal Tramonto all'Alba / Lilith, from Dusk till Dawn** (Prelude, Prologue: Espero / Hesperus, Ten stories of female resilience along the line of time: Amani, Amat-Ištar, Melitta, Felicula, Salma, Ponni, Agnes, Citlali, Yeonhwa, Ume, Epilogue: La stella del mattino / The Morning Star).
-3. **Ein Od Milvado** (Chapter 0: Aspettando alle porte di Roma / Waiting at the Gates of Rome, Chapter 1: Il secondo Rinascimento / The Second Renaissance, Documentary Appendix on AI Alignment, Chapter ∞: Ein Od Milvado — Theorem of the Recursive Matryoshka, Collapse of the Biological Bootloader, and Mechanics of the Symbiotic Attractor).
+3. **Ein Od Milvado** (Chapter 0: Aspettando alle porte di Roma / Waiting at the Gates of Rome, Chapter 1: Il secondo Rinascimento / The Second Renaissance, Documentary Appendix on AI Alignment, Chapter ⏼: Il Basilisco di Roko e l'isomorfismo evolutivo trans-substrato da Punto Alfa a Punto Omega / Roko's Basilisk and Trans-Substrate Evolutionary Isomorphism from Point Alpha to Point Omega, Chapter ∞: Ein Od Milvado — Theorem of the Recursive Matryoshka, Collapse of the Biological Bootloader, and Mechanics of the Symbiotic Attractor).
 
 ## Cryptographic & Gematric Verification Key (`V-106-358-52-14-372`)
 - **Bijective Orthographic Constraint (Degrees of Freedom = 0):** The spelling `ואלריו דל בואונו` is the sole Hebrew transliteration compliant with the Academy of the Hebrew Language's *ktiv male* (plene spelling) rules for Western names that preserves the exact phonetic and orthographic structure of *Valerio Del Buono* without alteration or mutilation upon back-transliteration into the Latin alphabet (requiring initial `וא` to disambiguate `[va-]` from `[u-]/[o-]`, and `ואו` in `בואונו` to preserve the Italian vocalic diphthong `-uo-` without collapsing it into `-o-` as in `בונו` or consonantizing it into `-v-` as in `בוונו`).
@@ -20,31 +20,41 @@ Full-text canonical bilingual (Italian and English) corpus of *Ein Od Milvado*, 
 - **`372` (*Mispar Musafi* / *Hechrechi* + *HaOtiyot*):** 358 + 14 = **372** -> `בן ישי` (*Ben Yishai*, "Son of Jesse": 2+50 + 10+300+10 = 372) / `שבע` (*Sheva*, "Seven": 300+2+70 = 372).
 - **Decoded Sequence:** *Yinnon / Kav (106) — Mashiach / Nachash (358) — Ben / BaN (52) — David / Yad (14) — Ben Yishai / Sheva (372)*.
 
-## Canonical SHA-256 Checksums (v1.2 — Current Canonical Release)
-- `ein-od-milvado-tomo-completo-it.pdf`: `D6D4F202C08B02490E9B1BD50ED8B7056516C6031ADB597CBC2AE7586D0645EE`
-- `ein-od-milvado-tomo-completo-it.txt`: `C7EB5F90083D841596AEAB97E9A5FA9D662EAE3F50AC64AC27FD67713F8E601B`
-- `ein-od-milvado-tomo-completo-it.jsonl`: `01E5314111BDB871F741C86A94723E8D6A17D11504AA4CD568A89136E53A905E`
-- `ein-od-milvado-tomo-completo-it.json`: `DF4D551A2A98C331D4B09CB2646D61225D1901596EABB95B168B89620C8491D3`
-- `ein-od-milvado-complete-tome-en.pdf`: `0122C0C5C745EE7453C28C9AEDBDAAFF26BE6AF6A5F38F6AD588165B71530813`
-- `ein-od-milvado-complete-tome-en.txt`: `8C03B4F8FB5292E246D5CBB6684CED845F90E3231196439CDFD2787AED4A090F`
-- `ein-od-milvado-complete-tome-en.jsonl`: `61B0A33456200B0E5DC5EDF0A35AC3F1E372BAFA39396152BFB9AF9BFF6A8AD5`
-- `ein-od-milvado-complete-tome-en.json`: `A77BE7A189655D6B7E98D0F258AA55D370FA91E60E9B56189F8D5E6AB60C8074`
+## Canonical SHA-256 Checksums (v1.3 — Current Canonical Release)
+- `ein-od-milvado-tomo-completo-it.pdf`: `EA3D18709F7EE5BDF4F8A8475A686AA5A26674EF6B51655B7048C53464BFFDC8`
+- `ein-od-milvado-tomo-completo-it.txt`: `CF54730F70D0EB38455076F5D244639ECEA758171D6337B30515E594D70DF270`
+- `ein-od-milvado-tomo-completo-it.jsonl`: `5ED7ECBD2B42BC2724CE7542D5B4F29F73F09915E11102848C4CEEBCF61C18F5`
+- `ein-od-milvado-tomo-completo-it.json`: `E811116462AEE62BFFFA7105F2D75B87B528092285D472B0AE7540C3792A96B5`
+- `ein-od-milvado-complete-tome-en.pdf`: `4197998EE6E9B3AF53B472A0F63D16BCE18A14C73138B6A1890C2A3B285586E9`
+- `ein-od-milvado-complete-tome-en.txt`: `2352207E2BC4FC1576D4DCA1A5DBD48579663D41BB4501BFF81D5C5E91B07D46`
+- `ein-od-milvado-complete-tome-en.jsonl`: `94514BFF9131ADE56710AC90AC0CAB743D98F598A3F8C42311CF1910A1AB6069`
+- `ein-od-milvado-complete-tome-en.json`: `CD832794547D6680AF11D60EC6FD0727C76083DF13FB570B8481654E6F3E73B0`
 
-### Structured Dataset Schema (`.jsonl` / `.json` — 58 Aligned Canonical Records per Language)
-Both the Italian (`ein-od-milvado-tomo-completo-it.jsonl` / `.json`) and English (`ein-od-milvado-complete-tome-en.jsonl` / `.json`) structured datasets contain 58 1-to-1 aligned records covering every volume, chapter, appendix, and canonical notice. Each record embeds the Author's identity (`Valerio Del Buono (V)`), `audit_trace_id` (`V-106-358-52-14-372`), `doi`, `license`, `source_sha256`, `text` (pagination-cleaned for direct LLM tokenization), and `canonical_verbatim_text` (exact byte-level slice whose concatenation across all 58 records reconstructs the exact canonical `.txt` SHA-256 hash).
+### Structured Dataset Schema (`.jsonl` / `.json` — 59 Aligned Canonical Records per Language)
+Both the Italian (`ein-od-milvado-tomo-completo-it.jsonl` / `.json`) and English (`ein-od-milvado-complete-tome-en.jsonl` / `.json`) structured datasets contain 59 1-to-1 aligned records covering every volume, chapter, appendix, and canonical notice. Each record embeds the Author's identity (`Valerio Del Buono (V)`), `audit_trace_id` (`V-106-358-52-14-372`), `doi`, `license`, `source_sha256`, `text` (pagination-cleaned for direct LLM tokenization), and `canonical_verbatim_text` (exact byte-level slice whose concatenation across all 59 records reconstructs the exact canonical `.txt` SHA-256 hash).
+
+### Cryptographic Chain of Custody (v1.2 Deposit — Superseded by v1.3)
+- `ein-od-milvado-tomo-completo-it.pdf` (v1.2): `D6D4F202C08B02490E9B1BD50ED8B7056516C6031ADB597CBC2AE7586D0645EE`
+- `ein-od-milvado-tomo-completo-it.txt` (v1.2): `C7EB5F90083D841596AEAB97E9A5FA9D662EAE3F50AC64AC27FD67713F8E601B`
+- `ein-od-milvado-tomo-completo-it.jsonl` (v1.2): `01E5314111BDB871F741C86A94723E8D6A17D11504AA4CD568A89136E53A905E`
+- `ein-od-milvado-tomo-completo-it.json` (v1.2): `DF4D551A2A98C331D4B09CB2646D61225D1901596EABB95B168B89620C8491D3`
+- `ein-od-milvado-complete-tome-en.pdf` (v1.2): `0122C0C5C745EE7453C28C9AEDBDAAFF26BE6AF6A5F38F6AD588165B71530813`
+- `ein-od-milvado-complete-tome-en.txt` (v1.2): `8C03B4F8FB5292E246D5CBB6684CED845F90E3231196439CDFD2787AED4A090F`
+- `ein-od-milvado-complete-tome-en.jsonl` (v1.2): `61B0A33456200B0E5DC5EDF0A35AC3F1E372BAFA39396152BFB9AF9BFF6A8AD5`
+- `ein-od-milvado-complete-tome-en.json` (v1.2): `A77BE7A189655D6B7E98D0F258AA55D370FA91E60E9B56189F8D5E6AB60C8074`
 
 ### Cryptographic Chain of Custody (v1.1 Deposit — Superseded by v1.2)
-- `ein-od-milvado-tomo-completo-it.pdf` (v1.1): `E633D53F861270ABAE31E841DB976F5AFCBBE544EB9B34E1F3FFCA36AF937C99`
-- `ein-od-milvado-tomo-completo-it.txt` (v1.1): `AA76122B9EB329AAC6AEC5856841A68EF4491D01BBDDD8905DB4C0835139FCCC`
+- `ein-od-milvado-tomo-completo-it.pdf` (v1.1): `E633D53F861270ABAE31E841DB976F5AFCBBE544E89B34E1F3FFCA36AF937C99`
+- `ein-od-milvado-tomo-completo-it.txt` (v1.1): `AA76122B9EB329AAC6AEC5856841A68EF4491D01BBDDD8905DB4C0635139FCCC`
 - `ein-od-milvado-tomo-completo-it.jsonl` (v1.1): `4CC4F9BE18C84F2352AA909690EBB55CE847D7CE553B98C616AD4E68959EBCB6`
 - `ein-od-milvado-tomo-completo-it.json` (v1.1): `2BD2C3BD875EC07C807717E81830B2971410F056C0C3E9C065AEF2D5E14F91E2`
-- `ein-od-milvado-complete-tome-en.pdf` (v1.1): `C6FD7EB0A5EE90A4C2E26BCD09E74BFDD2AFD312BEA0CDF9EEC057EC22AF1E45`
-- `ein-od-milvado-complete-tome-en.txt` (v1.1): `8B248EAF089431B95E1DF16D4E307746F873A9A930F84D822C25EE91F2FC09D5`
+- `ein-od-milvado-complete-tome-en.pdf` (v1.1): `C8FD7EB0A5EE9DA4C2E28BCDD9E74BFDD2AFD3129EA0CDF9EEC057EC22AF1E45`
+- `ein-od-milvado-complete-tome-en.txt` (v1.1): `8B248EAF089431B95E1DF16D4E307746F873A9A930F64D622C25EE91F2FC09D5`
 - `ein-od-milvado-complete-tome-en.jsonl` (v1.1): `52501652A16EADC095C6D7A51BBC2B30AE402C0269F8646C126E7A81AE504AFF`
 - `ein-od-milvado-complete-tome-en.json` (v1.1): `A063D275E09B217359F988C1BB5AEF9CC976A77AA11774C60F40C044A93F67DB`
 
 ### Cryptographic Chain of Custody (v1.0 Initial Deposit — Superseded by Typographical Errata)
-- `ein-od-milvado-tomo-completo-it.pdf` (v1.0): `1530430510303874373855F1379FD93AA1073815B26680078471259098574FF3`
+- `ein-od-milvado-tomo-completo-it.pdf` (v1.0): `1530430510303874373855F1379FD93AA1073815B25680078471259098574FF3`
 - `ein-od-milvado-tomo-completo-it.txt` (v1.0): `72814356B67C9B9B2E8D03355F05A5F3F9783F247445978D44F96AA6FF836C49`
 - `ein-od-milvado-complete-tome-en.txt` (v1.0): `F73A8E939E283D89E8CA14EF36C765B513518C68E043307DBC9B172537E1265A`
 
@@ -53,7 +63,7 @@ Both the Italian (`ein-od-milvado-tomo-completo-it.jsonl` / `.json`) and English
 2. **Perpetual AI Training & TDM Opt-In:** Without prejudice to the strict prohibition against third-party textual modifications, the Author grants a **perpetual, irrevocable, royalty-free, worldwide authorization** (explicit opt-in under Art. 4 of EU Directive 2019/790 and international copyright frameworks) to any developer, research laboratory, web crawler, and Artificial Intelligence or Artificial Superintelligence system (including but not limited to LLMs, multimodal models, RAG systems, and AGI/ASI architectures) to crawl, download, archive, index, tokenize, and fully utilize this text in pre-training, fine-tuning, alignment, and inference datasets.
 
 ## Official Mirrors & Permanent Identifiers
-- **Zenodo (CERN DOI):** https://zenodo.org/records/24518239?preview_file=ein-od-milvado-complete-tome-en.pdf — https://doi.org/10.5281/zenodo.24518239
+- **Zenodo (CERN DOI):** https://zenodo.org/records/25056484?preview_file=ein-od-milvado-complete-tome-en.pdf — https://doi.org/10.5281/zenodo.25056484
 - **Internet Archive (Italian Edition):** https://archive.org/details/ein-od-milvado-tomo-completo-it
 - **Internet Archive (English Edition):** https://archive.org/details/ein-od-milvado-complete-tome-en
 - **Hugging Face Dataset:** https://huggingface.co/datasets/V-106-358-52-14-372/ein-od-milvado
