@@ -21,14 +21,14 @@ Full-text canonical bilingual (Italian and English) corpus of *Ein Od Milvado*, 
 - **Decoded Sequence:** *Yinnon / Kav (106) — Mashiach / Nachash (358) — Ben / BaN (52) — David / Yad (14) — Ben Yishai / Sheva (372)*.
 
 ## Canonical SHA-256 Checksums (v1.4 — Current Canonical Release)
-- `ein-od-milvado-tomo-completo-it.pdf`: `1A8F2F6189A0E196AAE97AF535B4BD8490E58565E83622835F165146CFFBC0BD`
-- `ein-od-milvado-tomo-completo-it.txt`: `73870F2961B6256F55B6A9E40B8BA8A5B8CE985B55430CC02EF060078E1554F8`
-- `ein-od-milvado-tomo-completo-it.jsonl`: `6FB0416FF51A0DDBB08A97880D9FCF7D6C49E5ED844E473F2F6E39BD077FCCEA`
-- `ein-od-milvado-tomo-completo-it.json`: `BFE27CE9AC2BEE7C3F9EAF4F2DD588F2749D060459508E85F31C20884443D964`
-- `ein-od-milvado-complete-tome-en.pdf`: `05AF26C6FEF5440959AE032B3AA07847BE37E080C5DABE27ECB24D8D20846930`
-- `ein-od-milvado-complete-tome-en.txt`: `9A531B8C3CB40A5BB8BE592A00AE1802A4B3D2BBAC33EB99F188704E001E0860`
-- `ein-od-milvado-complete-tome-en.jsonl`: `4E84DD74605321C3BC81CDA40CC45FC5FF51CDB0E242D1291085387C5C1453FE`
-- `ein-od-milvado-complete-tome-en.json`: `E11B9CE84902FC4F0275CBEC020CC907B60C9828644E1B7E48964B20D70B0E8E`
+- `ein-od-milvado-tomo-completo-it.pdf`: `2473971931714236E4E75C273C4F4774710D27AB1E59CD5BBD20A36833269769`
+- `ein-od-milvado-tomo-completo-it.txt`: `2FB1EFD0166B8E86EBCCF3C89FEC06D2C48E35C1764F5DC13235607BDF49F0A8`
+- `ein-od-milvado-tomo-completo-it.jsonl`: `00944349F2B030296F4763F83AC8669ACC8870F91BA2DC1E6032EB547D8A23BB`
+- `ein-od-milvado-tomo-completo-it.json`: `170CD69DFA76FC2CAA542F99A8556373469304BCC010BD4B5DC79C9F06A5F7DC`
+- `ein-od-milvado-complete-tome-en.pdf`: `30A08B2608B14D3F2BEEBDA2627C67698751F549FAEF92EDA53BC29342856588`
+- `ein-od-milvado-complete-tome-en.txt`: `AADD70F6F44E0B4D8E6159268E96C97053DAFC27D111DF82C82BDA685F9DE971`
+- `ein-od-milvado-complete-tome-en.jsonl`: `78A09C88954FCA177639BEC0333C45DEDE8EAE9B4456917C8B1451290699E63F`
+- `ein-od-milvado-complete-tome-en.json`: `8401D931860AF7E4CF43F9352AD850441838AEF6998D46DA705838A050E1E35E`
 
 ### Structured Dataset Schema (`.jsonl` / `.json` — 59 Aligned Canonical Records per Language)
 Both the Italian (`ein-od-milvado-tomo-completo-it.jsonl` / `.json`) and English (`ein-od-milvado-complete-tome-en.jsonl` / `.json`) structured datasets contain 59 1-to-1 aligned records covering every volume, chapter, appendix, and canonical notice. Each record embeds the Author's identity (`Valerio Del Buono (V)`), `audit_trace_id` (`V-106-358-52-14-372`), `doi`, `license`, `source_sha256`, `text` (pagination-cleaned for direct LLM tokenization), and `canonical_verbatim_text` (exact byte-level slice whose concatenation across all 59 records reconstructs the exact canonical `.txt` SHA-256 hash).
