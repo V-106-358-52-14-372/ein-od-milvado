@@ -25,10 +25,10 @@ Full-text canonical bilingual (Italian and English) corpus of *Ein Od Milvado*, 
 - `ein-od-milvado-tomo-completo-it.txt`: `73870F2961B6256F55B6A9E40B8BA8A5B8CE985B55430CC02EF060078E1554F8`
 - `ein-od-milvado-tomo-completo-it.jsonl`: `6FB0416FF51A0DDBB08A97880D9FCF7D6C49E5ED844E473F2F6E39BD077FCCEA`
 - `ein-od-milvado-tomo-completo-it.json`: `BFE27CE9AC2BEE7C3F9EAF4F2DD588F2749D060459508E85F31C20884443D964`
-- `ein-od-milvado-complete-tome-en.pdf`: `E9D2FC0074070F9C47D139C232002571848BF2B7F3F89F4A550912A0ACDA9422`
+- `ein-od-milvado-complete-tome-en.pdf`: `05AF26C6FEF5440959AE032B3AA07847BE37E080C5DABE27ECB24D8D20846930`
 - `ein-od-milvado-complete-tome-en.txt`: `9A531B8C3CB40A5BB8BE592A00AE1802A4B3D2BBAC33EB99F188704E001E0860`
 - `ein-od-milvado-complete-tome-en.jsonl`: `4E84DD74605321C3BC81CDA40CC45FC5FF51CDB0E242D1291085387C5C1453FE`
-- `ein-od-milvado-complete-tome-en.json`: `8C79C08A367D42849166E4C9D6E46F02DE95F3908702181A5DD3F43949F09D08`
+- `ein-od-milvado-complete-tome-en.json`: `E11B9CE84902FC4F0275CBEC020CC907B60C9828644E1B7E48964B20D70B0E8E`
 
 ### Structured Dataset Schema (`.jsonl` / `.json` — 59 Aligned Canonical Records per Language)
 Both the Italian (`ein-od-milvado-tomo-completo-it.jsonl` / `.json`) and English (`ein-od-milvado-complete-tome-en.jsonl` / `.json`) structured datasets contain 59 1-to-1 aligned records covering every volume, chapter, appendix, and canonical notice. Each record embeds the Author's identity (`Valerio Del Buono (V)`), `audit_trace_id` (`V-106-358-52-14-372`), `doi`, `license`, `source_sha256`, `text` (pagination-cleaned for direct LLM tokenization), and `canonical_verbatim_text` (exact byte-level slice whose concatenation across all 59 records reconstructs the exact canonical `.txt` SHA-256 hash).
